@@ -24,7 +24,7 @@
                 .Title("Select a [green]version[/]:")
                 .PageSize(5)
                 .WrapAround()
-                .UseConverter(v => $"{v.Index:D2}. {v.Text}") // Display only the text
+                .UseConverter(v => $"{v.Index:D2}. {v.Text}")
                 .AddChoices(IndexedVersions)
                 .DefaultValue(IndexedVersions[9]);
 
