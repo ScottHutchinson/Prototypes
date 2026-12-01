@@ -17,9 +17,9 @@
             "v12170002"
         ];
 
-        private static readonly (int Index, string Text)[] IndexedVersions = Versions.Select((text, index) => (Index: index, Text: text)).ToArray();
+        private static readonly (int Index, string Text)[] IndexedVersions = [.. Versions.Select((text, index) => (Index: index, Text: text))];
 
-        static void Main(string[] args) {
+        static void Main() {
             var sprompt = new SelectionPrompt<(int Index, string Text)>()
                 .Title("Select a [green]version[/]:")
                 .PageSize(5)
